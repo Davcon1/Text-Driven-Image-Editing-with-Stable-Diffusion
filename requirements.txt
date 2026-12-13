@@ -1,0 +1,12 @@
+torch>=2.1
+torchvision
+diffusers>=0.25
+transformers>=4.36
+accelerate
+controlnet_aux>=0.0.7
+torchmetrics[multimodal]>=1.0
+numpy
+pillow
+pandas
+matplotlib
+pytest
